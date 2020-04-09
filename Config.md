@@ -101,12 +101,6 @@
 |XML:|`<LimitPlayers>value</LimitPlayers>`|
 |Description:| Replace `value` with `true` to apply limit to players or `false` not to apply limit to players. |
 
-|Setting:|Limit|
-|:----|:----|
-|XML:|`<Limit>value</Limit>`|
-|Description:| Replace `value` with an integer of limit to be set for the limitItem|
-
-
 |Setting:|Punishment|
 |:----|:----|
 |XML:|`<Punishment>value</Punishment>`|
