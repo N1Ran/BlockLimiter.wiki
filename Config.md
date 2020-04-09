@@ -123,7 +123,7 @@
 |XML:|`<IgnoreNpcs>value</IgnoreNpcs>`|
 |Description:| Replace `value` with `true` to ignore NPC grids or `false` limit NPC grids also|
 
-|Setting:|LimitGrids|
+|Setting:|RestrictProjection|
 |:----|:----|
 |XML:|`<RestrictProjection>value</RestrictProjection>`|
 |Description:| Will remove blocks that may become/are over current limit from new projection. Replace `value` with `true` to apply restriction to projectors or `false` not to apply restriction|
