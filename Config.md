@@ -27,43 +27,43 @@
 |Setting:|EnableLimits|
 |:----|:----|
 |XML:|`<EnableLimits>value</EnableLimits>`|
-|Description:| Replace `value` with `true` to enable or `false` to disable |
+|Description:| Setting for limit state Replace `value` with `true` to enable or `false` to disable |
 
 |Setting:|EnablConvertBlock|
 |:----|:----|
 |XML:|`<EnablConvertBlock>value</EnablConvertBlock>`|
-|Description:| Replace `value` with `true` to enable or `false` to disable |
+|Description:| Setting for block grid conversion if it would violate a limit. Replace `value` with `true` to enable or `false` to disable |
 
 |Setting:|BlockOwnershipTransfer|
 |:----|:----|
 |XML:|`<BlockOwnershipTransfer>value</BlockOwnershipTransfer>`|
-|Description:| Replace `value` with `true` to enable or `false` to disable |
+|Description:| Setting for ownership transfer blocking if it would violate a limit. Replace `value` with `true` to enable or `false` to disable |
 
 |Setting:|UseVanillaLimits|
 |:----|:----|
 |XML:|`<UseVanillaLimits>value</UseVanillaLimits>`|
-|Description:| Replace `value` with `true` to enable or `false` to disable | 
+|Description:| Setting to use set vanilla limits.  Replace `value` with `true` to enable or `false` to disable | 
 
 |Setting:|EnableLog|
 |:----|:----|
 |XML:|`<EnableLog>value</EnableLog>`|
-|Description:| Replace `value` with `true` to enable or `false` to disable | 
+|Description:| Enable/Disable logging. Replace `value` with `true` to enable or `false` to disable | 
 
 ### Annoy Settings  
 |Setting:|Annoy|
 |:----|:----|
 |XML:|`<Annoy>value</Annoy>`|
-|Description:| Replace `value` with `true` to enable or `false` to disable | 
+|Description:| Annoyance message switch.  Replace `value` with `true` to enable or `false` to disable | 
 
 |Setting:|AnnoyMessage|
 |:----|:----|
 |XML:|`<AnnoyMessage>value</AnnoyMessage>`|
-|Description:| Replace `value` with the message you would like to be displayed | 
+|Description:| Message displayed to players who are over the limit.  Replace `value` with the message you would like to be displayed | 
 
 |Setting:|AnnoyInterval|
 |:----|:----|
 |XML:|`<AnnoyInterval>value</AnnoyInterval>`|
-|Description:| Replace `value` a number of seconds Annoy message is sent| 
+|Description:|  Interval between messages. Replace `value` a number of seconds Annoy message is sent| 
 
 |Setting:|AnnoyDuration|
 |:----|:----|
@@ -74,7 +74,62 @@
 |Setting:|BlockList|
 |:----|:----|
 |XML:|`<BlockList>value</BlockList>`|
-|Description:| Replace `value` with strings of block TypeIDs, SubtypeIds, and/or Pairnames ie `<string>Beacon</string>`|
+|Description:| Replace `value` with strings of block TypeIDs, SubtypeIds, and/or Pairnames ie `<string>Beacon</string>`| 
+
+|Setting:|Exceptions|
+|:----|:----|
+|XML:|`<Exceptions>value</Exceptions>`|
+|Description:| Replace `value` with strings of names, steamId, id and/or tags from players, faction, and grids to be excepted by the limit ie `<string>SPRT</string>`|
+
+|Setting:|Limit|
+|:----|:----|
+|XML:|`<Limit>value</Limit>`|
+|Description:| Replace `value` with an integer of limit to be set for the limitItem|
+
+|Setting:|LimitFaction|
+|:----|:----|
+|XML:|`<LimitFaction>value</LimitFaction>`|
+|Description:| Replace `value` with `true` to apply limit to faction or `false` not to apply limit to factions. |
+
+|Setting:|LimitGrids|
+|:----|:----|
+|XML:|`<LimitGrids>value</LimitGrids>`|
+|Description:| Replace `value` with `true` to apply limit to grids or `false` not to apply limit to grids. |
+
+|Setting:|LimitPlayers|
+|:----|:----|
+|XML:|`<LimitPlayers>value</LimitPlayers>`|
+|Description:| Replace `value` with `true` to apply limit to players or `false` not to apply limit to players. |
+
+|Setting:|Limit|
+|:----|:----|
+|XML:|`<Limit>value</Limit>`|
+|Description:| Replace `value` with an integer of limit to be set for the limitItem|
+
+
+|Setting:|Punishment|
+|:----|:----|
+|XML:|`<Punishment>value</Punishment>`|
+|Description:| Replace `value` with the appropriate punishment for violators of the limit. Options are: `None`, `DeleteBlock`, `ShutOffBlock`, and `Explode` |
+
+
+|Setting:|GridTypeBlock|
+|:----|:----|
+|XML:|`<GridTypeBlock>value</GridTypeBlock>`|
+|Description:| Decides if to apply limit base on selected grid state/CubeSize.  Replace `value` with the appropriate GridType for the limit.  Options are: `AllGrids`, `SmallGridsOnly`, `LargeGridsOnly`, `StationsOnly`, and `ShipsOnly`|
+
+|Setting:|IgnoreNpcs|
+|:----|:----|
+|XML:|`<IgnoreNpcs>value</IgnoreNpcs>`|
+|Description:| Replace `value` with `true` to ignore NPC grids or `false` limit NPC grids also|
+
+|Setting:|LimitGrids|
+|:----|:----|
+|XML:|`<RestrictProjection>value</RestrictProjection>`|
+|Description:| Will remove blocks that may become/are over current limit from new projection. Replace `value` with `true` to apply restriction to projectors or `false` not to apply restriction|
+
+
+
 
 
 
