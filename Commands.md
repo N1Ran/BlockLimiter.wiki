@@ -5,6 +5,47 @@
 |Command:|`!blocklimit update`|
 |Description:| Updates the command. This command must be inputted twice to trigger, and comes with a min cooldown.|
 
+|Command:|Enable|
+|:----|:----|
+|Command:|`!blocklimit enable value`|
+|Description:| Enable/disable the plugin. Replace `value` with `true` to enable and `false` to disable.|
+
+|Command:|Reload|
+|:----|:----|
+|Command:|`!blocklimit reload`|
+|Description:| This command is best used if you make changes to the limit settings to reload the plugin without having to restart the server.|
+
+|Command:|Violations|
+|:----|:----|
+|Command:|`!blocklimit violations`|
+|Description:| This is a moderator command to list current limit violations on the server.|
+
+|Command:|Update Player|
+|:----|:----|
+|Command:|`!blocklimit updateplayer value`|
+|Description:| Updates limits for the listed player. Replace `value` with player's name, Id, or steamId. |
+
+|Command:|Update Grid|
+|:----|:----|
+|Command:|`!blocklimit updategrid value`|
+|Description:| Updates limits for the listed grid. Replace `value` with grid's name or Id.|
+
+|Command:|Grid Limit|
+|:----|:----|
+|Command:|`!blocklimit gridlimit value`|
+|Description:| Lists provided grid's current limits. Replace `value` with grid's name or Id.|
+
+|Command:|Faction Limit|
+|:----|:----|
+|Command:|`!blocklimit factionlimit value`|
+|Description:| Lists provided faction's limits. Replace `value` with faction tag.|
+
+|Command:|Player Limit|
+|:----|:----|
+|Command:|`!blocklimit playerlimit value`|
+|Description:| Lists provided player's limits. Replace `value` with player's name, Id, or SteamId|
+
+
 ## Players
 |Command:|MyLimit|
 |:----|:----|
@@ -15,3 +56,8 @@
 |:----|:----|
 |Command:|`!blocklimit limits`|
 |Description:|Shows current limits.|
+
+|Command:|Pair names|
+|:----|:----|
+|Command:|`!blocklimit pairnames`|
+|Description:| List all possible pair names on the server.|
