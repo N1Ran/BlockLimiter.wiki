@@ -39,6 +39,11 @@
 |XML:|`<BlockOwnershipTransfer>value</BlockOwnershipTransfer>`|
 |Description:| Setting for ownership transfer blocking if it would violate a limit. Replace `value` with `true` to enable or `false` to disable |
 
+|Setting:|MergerBlocking|
+|:----|:----|
+|XML:|`<MergerBlocking>value</MergerBlocking>`|
+|Description:| This will prevent grids to be merged if there's a possible violation upon merging. Replace `value` with `true` to enable or `false` to disable |
+
 |Setting:|UseVanillaLimits|
 |:----|:----|
 |XML:|`<UseVanillaLimits>value</UseVanillaLimits>`|
