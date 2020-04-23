@@ -22,13 +22,18 @@
 
 |Command:|Update Player|
 |:----|:----|
-|Command:|`!blocklimit updateplayer value`|
+|Command:|`!blocklimit update -player=value`|
 |Description:| Updates limits for the listed player. Replace `value` with player's name, Id, or steamId. |
 
 |Command:|Update Grid|
 |:----|:----|
-|Command:|`!blocklimit updategrid value`|
-|Description:| Updates limits for the listed grid. Replace `value` with grid's name or Id.|
+|Command:|`!blocklimit update -grid=value`|
+|Description:| Updates limits for the listed grid. Replace `value` with grid's name or Id.|+
+
+|Command:|Update Grid|
+|:----|:----|
+|Command:|`!blocklimit update -faction=value`|
+|Description:| Updates limits for the listed faction. Replace `value` with faction's tag.|
 
 |Command:|Grid Limit|
 |:----|:----|
