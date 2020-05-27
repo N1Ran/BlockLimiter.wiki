@@ -66,3 +66,8 @@
 |:----|:----|
 |Command:|`!blocklimit pairnames`|
 |Description:| List all possible pair names on the server.|
+
+|Command:|Update Limit|
+|:----|:----|
+|Command:|`!blocklimit update mylimit`|
+|Description:| List all possible pair names on the server.|
