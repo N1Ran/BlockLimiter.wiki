@@ -70,4 +70,4 @@
 |Command:|Update Limit|
 |:----|:----|
 |Command:|`!blocklimit update mylimit`|
-|Description:| List all possible pair names on the server.|
+|Description:| Updates player's limit on the server.  It has a 5min cool-down per player |
