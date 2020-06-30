@@ -9,7 +9,6 @@
         <string>shipgrinder</string>
         <string>shipwelder</string>
       </BlockList>
-      <BlockPairName />
       <Exceptions />
       <Limit>15</Limit>
       <LimitFaction>false</LimitFaction>
@@ -26,7 +25,6 @@
         <string>Assembler</string>
         <string>Refinery</string>
       </BlockList>
-      <BlockPairName />
       <Exceptions />
       <Limit>15</Limit>
       <LimitFaction>false</LimitFaction>
@@ -44,7 +42,6 @@
         <string>shipgrinder</string>
         <string>shipwelder</string>
       </BlockList>
-      <BlockPairName />
       <Exceptions />
       <Limit>50</Limit>
       <LimitFaction>false</LimitFaction>
@@ -62,7 +59,6 @@
         <string>Refinery</string>
         <string>blastfurnace</string>
       </BlockList>
-      <BlockPairName />
       <Exceptions />
       <Limit>100</Limit>
       <LimitFaction>false</LimitFaction>
@@ -78,7 +74,6 @@
       <BlockList>
         <string>survivalkit</string>
       </BlockList>
-      <BlockPairName />
       <Exceptions />
       <Limit>2</Limit>
       <LimitFaction>false</LimitFaction>
@@ -94,7 +89,6 @@
       <BlockList>
         <string>OxygenTank</string>
       </BlockList>
-      <BlockPairName />
       <Exceptions />
       <Limit>15</Limit>
       <LimitFaction>false</LimitFaction>
@@ -110,7 +104,6 @@
       <BlockList>
         <string>OxygenGenerator</string>
       </BlockList>
-      <BlockPairName />
       <Exceptions />
       <Limit>10</Limit>
       <LimitFaction>false</LimitFaction>
@@ -122,16 +115,24 @@
       <RestrictProjection>true</RestrictProjection>
     </LimitItem>
   </LimitItems>
-  <ServerName>BlockLimiter</ServerName>
-  <EnableLimits>true</EnableLimits>
-  <EnableConvertBlock>true</EnableConvertBlock>
-  <BlockOwnershipTransfer>true</BlockOwnershipTransfer>
+  <MaxBlocksSmallGrid>15000</MaxBlocksSmallGrid>
+  <MaxBlocksLargeGrid>0</MaxBlocksLargeGrid>
   <MaxBlockSizeShips>25000</MaxBlockSizeShips>
   <MaxBlockSizeStations>75000</MaxBlockSizeStations>
-  <MaxBlocksLargeGrid>0</MaxBlocksLargeGrid>
-  <MaxBlocksSmallGrid>15000</MaxBlocksSmallGrid>
+  <EnableLimits>true</EnableLimits>
+  <ServerName>BlockLimiter</ServerName>
+  <DenyMessage>Limit reached</DenyMessage>
+  <ProjectionDenyMessage>Blocks removed from projection due for going over limit</ProjectionDenyMessage>
+  <EnableConvertBlock>true</EnableConvertBlock>
+  <BlockOwnershipTransfer>true</BlockOwnershipTransfer>
+  <MergerBlocking>false</MergerBlocking>
   <UseVanillaLimits>false</UseVanillaLimits>
-  <EnableLog>true</EnableLog>
+  <GeneralException>
+    <string>Splice24</string>
+  </GeneralException>
+  <CountProjections>false</CountProjections>
+  <KillNoOwnerBlocks>false</KillNoOwnerBlocks>
+  <LogFileName>BlockLimiter-${shortdate}.log</LogFileName>
   <Annoy>true</Annoy>
   <PunishInterval>300000</PunishInterval>
   <AnnoyMessage>You're over set limit.  Use "!blocklimit mylimit" to access your limits</AnnoyMessage>
