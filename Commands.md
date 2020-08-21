@@ -48,11 +48,18 @@
 |Command:|Player Limit|
 |:----|:----|
 |Command:|`!blocklimit playerlimit value`|
-|Description:| Lists provided player's limits. Replace `value` with player's name, Id, or SteamId||Command:|Player Limit| 
+|Description:| Lists provided player's limits. Replace `value` with player's name, Id, or SteamId| 
 
+|Command:|Annoy| 
 |:----|:----|
 |Command:|`!blocklimit annoy`|
-|Description:| Runs the annoy method and would trigger message to any player who is over the limit|
+|Description:| Runs the annoy method and would trigger message to any player who is over the limit| 
+
+|Command:|Punish| 
+|:----|:----|
+|Command:|`!blocklimit punish value`|
+|Description:| Will trigger the punishment and return an integer value of how many blocks were punished.  
+'Value' can be empty to run entire punishment or you can filter by `-player:` `-faction:` `-grid:` and/or `-punishment:` |
 
 
 ## Players
