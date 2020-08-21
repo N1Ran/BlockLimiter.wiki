@@ -48,7 +48,11 @@
 |Command:|Player Limit|
 |:----|:----|
 |Command:|`!blocklimit playerlimit value`|
-|Description:| Lists provided player's limits. Replace `value` with player's name, Id, or SteamId|
+|Description:| Lists provided player's limits. Replace `value` with player's name, Id, or SteamId||Command:|Player Limit| 
+
+|:----|:----|
+|Command:|`!blocklimit annoy`|
+|Description:| Runs the annoy method and would trigger message to any player who is over the limit|
 
 
 ## Players
