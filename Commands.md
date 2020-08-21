@@ -58,7 +58,7 @@
 |Command:|Punish| 
 |:----|:----|
 |Command:|`!blocklimit punish value`|
-|Description:| Will trigger the punishment and return an integer value of how many blocks were punished. 'Value' can be empty to run entire punishment or you can filter by `-player:` `-faction:` `-grid:` and/or `-punishment:` |
+|Description:| Will trigger the punishment and return an integer value of how many blocks were punished. 'Value' can be empty to run entire punishment or you can filter by `-player=` `-faction=` `-grid=` and/or `-punishment=` |
 
 
 ## Players
