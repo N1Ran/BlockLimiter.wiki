@@ -75,7 +75,12 @@
 |Command:|Pair names|
 |:----|:----|
 |Command:|`!blocklimit pairnames`|
-|Description:| List all possible pair names on the server.|
+|Description:| List all possible pair names on the server.| 
+
+|Command:|Block Definitions|
+|:----|:----|
+|Command:|`!blocklimit definitions`|
+|Description:| List all possible block definitions on the server.|
 
 |Command:|Update Limit|
 |:----|:----|
