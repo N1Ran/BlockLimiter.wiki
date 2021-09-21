@@ -1,4 +1,4 @@
-### General Settings  
+# Main Setting
 |Setting:|ServerName|
 |:----|:----|
 |XML:|`<ServerName>BlockLimiter</ServerName>`|
@@ -55,28 +55,7 @@
 |Description:| Sets path for the plugin log file. Replace `value with` 
 `string` to file path or leave empty to output into TorchLog | 
 
-### Annoy Settings  
-|Setting:|Annoy|
-|:----|:----|
-|XML:|`<Annoy>value</Annoy>`|
-|Description:| Annoyance message switch.  Replace `value` with `true` to enable or `false` to disable | 
-
-|Setting:|AnnoyMessage|
-|:----|:----|
-|XML:|`<AnnoyMessage>value</AnnoyMessage>`|
-|Description:| Message displayed to players who are over the limit.  Replace `value` with the message you would like to be displayed | 
-
-|Setting:|AnnoyInterval|
-|:----|:----|
-|XML:|`<AnnoyInterval>value</AnnoyInterval>`|
-|Description:|  Interval between messages. Replace `value` a number of seconds Annoy message is sent| 
-
-|Setting:|AnnoyDuration|
-|:----|:----|
-|XML:|`<AnnoyDuration>value</AnnoyDuration>`|
-|Description:| Replace `value` a number of milliseconds the Annoy message is stays on player's screen| 
-
-## LimitItems  
+# LimitItems  
 |Setting:|BlockList|
 |:----|:----|
 |XML:|`<BlockList>value</BlockList>`|
@@ -134,8 +113,26 @@
 |Description:| Replace `value` with strings of excepted player's steamid, name and/or faction's tag.  ie <string>YoMomma</string>`.  This must be within the LimitItem section as it's an exception to targeted limit compared to the general exception |  
 
 
+# Punishment Settings  
+|Setting:|Annoy|
+|:----|:----|
+|XML:|`<Annoy>value</Annoy>`|
+|Description:| Annoyance message switch.  Replace `value` with `true` to enable or `false` to disable | 
 
+|Setting:|AnnoyMessage|
+|:----|:----|
+|XML:|`<AnnoyMessage>value</AnnoyMessage>`|
+|Description:| Message displayed to players who are over the limit.  Replace `value` with the message you would like to be displayed | 
 
+|Setting:|AnnoyInterval|
+|:----|:----|
+|XML:|`<AnnoyInterval>value</AnnoyInterval>`|
+|Description:|  Interval between messages. Replace `value` a number of seconds Annoy message is sent| 
+
+|Setting:|AnnoyDuration|
+|:----|:----|
+|XML:|`<AnnoyDuration>value</AnnoyDuration>`|
+|Description:| Replace `value` a number of milliseconds the Annoy message is stays on player's screen| 
 
 
 
