@@ -29,9 +29,9 @@
 |XML:|`<EnableLimits>value</EnableLimits>`|
 |Description:| Setting for limit state Replace `value` with `true` to enable or `false` to disable |
 
-|Setting:|EnablConvertBlock|
+|Setting:|EnableConvertBlock|
 |:----|:----|
-|XML:|`<EnablConvertBlock>value</EnablConvertBlock>`|
+|XML:|`<EnableConvertBlock>value</EnableConvertBlock>`|
 |Description:| Setting for block grid conversion if it would violate a limit. Replace `value` with `true` to enable or `false` to disable |
 
 |Setting:|BlockOwnershipTransfer|
@@ -49,10 +49,11 @@
 |XML:|`<UseVanillaLimits>value</UseVanillaLimits>`|
 |Description:| Setting to use set vanilla limits.  Replace `value` with `true` to enable or `false` to disable | 
 
-|Setting:|EnableLog|
+|Setting:|LogFileName|
 |:----|:----|
-|XML:|`<EnableLog>value</EnableLog>`|
-|Description:| Enable/Disable logging. Replace `value` with `true` to enable or `false` to disable | 
+|XML:|`<LogFileName>value</LogFileName>`|
+|Description:| Sets path for the plugin log file. Replace `value with` 
+`string` to file path or leave empty to output into TorchLog | 
 
 ### Annoy Settings  
 |Setting:|Annoy|
@@ -125,7 +126,13 @@
 |Setting:|RestrictProjection|
 |:----|:----|
 |XML:|`<RestrictProjection>value</RestrictProjection>`|
-|Description:| Will remove blocks that may become/are over current limit from new projection. Replace `value` with `true` to apply restriction to projectors or `false` not to apply restriction|
+|Description:| Will remove blocks that may become/are over current limit from new projection. Replace `value` with `true` to apply restriction to projectors or `false` not to apply restriction|  
+
+|Setting: |LimitException|
+|:----|:----|
+|XML:|`<Exceptions>value</Exceptions>` |
+|Description:| Replace `value` with strings of excepted player's steamid, name and/or faction's tag.  ie <string>YoMomma</string>`.  This must be within the LimitItem section as it's an exception to targeted limit compared to the general exception |  
+
 
 
 
