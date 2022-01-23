@@ -3,76 +3,136 @@
 <BlockLimiterConfig xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <LimitItems>
     <LimitItem>
-      <Name>GridShipTools</Name>
+      <Name>SmallGrids</Name>
       <BlockList>
-        <string>drill</string>
-        <string>shipgrinder</string>
+        <string>shipwelder</string>
+      </BlockList>
+      <Exceptions />
+      <Limit>5</Limit>
+      <LimitFaction>false</LimitFaction>
+      <GridTypeBlock>SmallGridsOnly</GridTypeBlock>
+      <LimitGrids>true</LimitGrids>
+      <LimitPlayers>false</LimitPlayers>
+      <Punishment>None</Punishment>
+      <IgnoreNpcs>false</IgnoreNpcs>
+      <RestrictProjection>false</RestrictProjection>
+      <LimitFilterType>None</LimitFilterType>
+      <LimitFilterOperator>LessThan</LimitFilterOperator>
+      <FilterValue>0</FilterValue>
+    </LimitItem>
+    <LimitItem>
+      <Name>LargeGrids</Name>
+      <BlockList>
+        <string>shipwelder</string>
+      </BlockList>
+      <Exceptions />
+      <Limit>5</Limit>
+      <LimitFaction>false</LimitFaction>
+      <GridTypeBlock>LargeGridsOnly</GridTypeBlock>
+      <LimitGrids>true</LimitGrids>
+      <LimitPlayers>false</LimitPlayers>
+      <Punishment>ShutOffBlock</Punishment>
+      <IgnoreNpcs>false</IgnoreNpcs>
+      <RestrictProjection>false</RestrictProjection>
+      <LimitFilterType>None</LimitFilterType>
+      <LimitFilterOperator>LessThan</LimitFilterOperator>
+      <FilterValue>0</FilterValue>
+    </LimitItem>
+    <LimitItem>
+      <Name>DynamicGrids</Name>
+      <BlockList>
+        <string>shipwelder</string>
+      </BlockList>
+      <Exceptions />
+      <Limit>10</Limit>
+      <LimitFaction>false</LimitFaction>
+      <GridTypeBlock>ShipsOnly</GridTypeBlock>
+      <LimitGrids>true</LimitGrids>
+      <LimitPlayers>false</LimitPlayers>
+      <Punishment>None</Punishment>
+      <IgnoreNpcs>false</IgnoreNpcs>
+      <RestrictProjection>false</RestrictProjection>
+      <LimitFilterType>None</LimitFilterType>
+      <LimitFilterOperator>LessThan</LimitFilterOperator>
+      <FilterValue>0</FilterValue>
+    </LimitItem>
+    <LimitItem>
+      <Name>UnsupportedStations</Name>
+      <BlockList>
         <string>shipwelder</string>
       </BlockList>
       <Exceptions />
       <Limit>15</Limit>
       <LimitFaction>false</LimitFaction>
-      <GridTypeBlock>AllGrids</GridTypeBlock>
+      <GridTypeBlock>StationsOnly</GridTypeBlock>
       <LimitGrids>true</LimitGrids>
       <LimitPlayers>false</LimitPlayers>
-      <Punishment>DeleteBlock</Punishment>
-      <IgnoreNpcs>true</IgnoreNpcs>
-      <RestrictProjection>true</RestrictProjection>
+      <Punishment>None</Punishment>
+      <IgnoreNpcs>false</IgnoreNpcs>
+      <RestrictProjection>false</RestrictProjection>
+      <LimitFilterType>None</LimitFilterType>
+      <LimitFilterOperator>LessThan</LimitFilterOperator>
+      <FilterValue>0</FilterValue>
     </LimitItem>
     <LimitItem>
-      <Name>GridProduction</Name>
+      <Name>SupportedStations</Name>
       <BlockList>
-        <string>Assembler</string>
-        <string>Refinery</string>
+        <string>shipwelder</string>
       </BlockList>
       <Exceptions />
-      <Limit>15</Limit>
+      <Limit>20</Limit>
       <LimitFaction>false</LimitFaction>
-      <GridTypeBlock>AllGrids</GridTypeBlock>
+      <GridTypeBlock>SupportedStationsOnly</GridTypeBlock>
       <LimitGrids>true</LimitGrids>
       <LimitPlayers>false</LimitPlayers>
-      <Punishment>DeleteBlock</Punishment>
-      <IgnoreNpcs>true</IgnoreNpcs>
-      <RestrictProjection>true</RestrictProjection>
+      <Punishment>None</Punishment>
+      <IgnoreNpcs>false</IgnoreNpcs>
+      <RestrictProjection>false</RestrictProjection>
+      <LimitFilterType>None</LimitFilterType>
+      <LimitFilterOperator>LessThan</LimitFilterOperator>
+      <FilterValue>0</FilterValue>
     </LimitItem>
     <LimitItem>
-      <Name>ShipToolsPlayers</Name>
+      <Name>Player</Name>
       <BlockList>
-        <string>drill</string>
-        <string>shipgrinder</string>
+        <string>shipwelder</string>
+        <string>refinery</string>
+      </BlockList>
+      <Exceptions />
+      <Limit>1</Limit>
+      <LimitFaction>false</LimitFaction>
+      <GridTypeBlock>AllGrids</GridTypeBlock>
+      <LimitGrids>false</LimitGrids>
+      <LimitPlayers>true</LimitPlayers>
+      <Punishment>ShutOffBlock</Punishment>
+      <IgnoreNpcs>true</IgnoreNpcs>
+      <RestrictProjection>false</RestrictProjection>
+      <LimitFilterType>None</LimitFilterType>
+      <LimitFilterOperator>LessThan</LimitFilterOperator>
+      <FilterValue>0</FilterValue>
+    </LimitItem>
+    <LimitItem>
+      <Name>Faction</Name>
+      <BlockList>
         <string>shipwelder</string>
       </BlockList>
       <Exceptions />
       <Limit>50</Limit>
-      <LimitFaction>false</LimitFaction>
+      <LimitFaction>true</LimitFaction>
       <GridTypeBlock>AllGrids</GridTypeBlock>
       <LimitGrids>false</LimitGrids>
-      <LimitPlayers>true</LimitPlayers>
-      <Punishment>DeleteBlock</Punishment>
+      <LimitPlayers>false</LimitPlayers>
+      <Punishment>None</Punishment>
       <IgnoreNpcs>false</IgnoreNpcs>
-      <RestrictProjection>true</RestrictProjection>
+      <RestrictProjection>false</RestrictProjection>
+      <LimitFilterType>None</LimitFilterType>
+      <LimitFilterOperator>LessThan</LimitFilterOperator>
+      <FilterValue>0</FilterValue>
     </LimitItem>
     <LimitItem>
-      <Name>PlayerProduction</Name>
+      <Name>TestPiston</Name>
       <BlockList>
-        <string>Assembler</string>
-        <string>Refinery</string>
-        <string>blastfurnace</string>
-      </BlockList>
-      <Exceptions />
-      <Limit>100</Limit>
-      <LimitFaction>false</LimitFaction>
-      <GridTypeBlock>AllGrids</GridTypeBlock>
-      <LimitGrids>false</LimitGrids>
-      <LimitPlayers>true</LimitPlayers>
-      <Punishment>DeleteBlock</Punishment>
-      <IgnoreNpcs>false</IgnoreNpcs>
-      <RestrictProjection>true</RestrictProjection>
-    </LimitItem>
-    <LimitItem>
-      <Name>SurvivalKit</Name>
-      <BlockList>
-        <string>survivalkit</string>
+        <string>ExtendedPistonBase</string>
       </BlockList>
       <Exceptions />
       <Limit>2</Limit>
@@ -80,63 +140,43 @@
       <GridTypeBlock>AllGrids</GridTypeBlock>
       <LimitGrids>true</LimitGrids>
       <LimitPlayers>false</LimitPlayers>
-      <Punishment>DeleteBlock</Punishment>
+      <Punishment>None</Punishment>
       <IgnoreNpcs>false</IgnoreNpcs>
-      <RestrictProjection>true</RestrictProjection>
-    </LimitItem>
-    <LimitItem>
-      <Name>GridGasTanks</Name>
-      <BlockList>
-        <string>OxygenTank</string>
-      </BlockList>
-      <Exceptions />
-      <Limit>15</Limit>
-      <LimitFaction>false</LimitFaction>
-      <GridTypeBlock>AllGrids</GridTypeBlock>
-      <LimitGrids>true</LimitGrids>
-      <LimitPlayers>false</LimitPlayers>
-      <Punishment>DeleteBlock</Punishment>
-      <IgnoreNpcs>false</IgnoreNpcs>
-      <RestrictProjection>true</RestrictProjection>
-    </LimitItem>
-    <LimitItem>
-      <Name>GridGasGen</Name>
-      <BlockList>
-        <string>OxygenGenerator</string>
-      </BlockList>
-      <Exceptions />
-      <Limit>10</Limit>
-      <LimitFaction>false</LimitFaction>
-      <GridTypeBlock>AllGrids</GridTypeBlock>
-      <LimitGrids>true</LimitGrids>
-      <LimitPlayers>false</LimitPlayers>
-      <Punishment>DeleteBlock</Punishment>
-      <IgnoreNpcs>false</IgnoreNpcs>
-      <RestrictProjection>true</RestrictProjection>
+      <RestrictProjection>false</RestrictProjection>
+      <LimitFilterType>None</LimitFilterType>
+      <LimitFilterOperator>LessThan</LimitFilterOperator>
+      <FilterValue>0</FilterValue>
     </LimitItem>
   </LimitItems>
-  <MaxBlocksSmallGrid>15000</MaxBlocksSmallGrid>
+  <MaxBlocksSmallGrid>0</MaxBlocksSmallGrid>
   <MaxBlocksLargeGrid>0</MaxBlocksLargeGrid>
-  <MaxBlockSizeShips>25000</MaxBlockSizeShips>
-  <MaxBlockSizeStations>75000</MaxBlockSizeStations>
+  <MaxBlockSizeShips>0</MaxBlockSizeShips>
+  <MaxBlockSizeStations>0</MaxBlockSizeStations>
+  <MaxBlockSizeProjections>0</MaxBlockSizeProjections>
+  <MaxSmallGrids>0</MaxSmallGrids>
+  <MaxLargeGrids>0</MaxLargeGrids>
+  <BlockType>None</BlockType>
   <EnableLimits>true</EnableLimits>
-  <ServerName>BlockLimiter</ServerName>
-  <DenyMessage>Limit reached</DenyMessage>
-  <ProjectionDenyMessage>Blocks removed from projection due for going over limit</ProjectionDenyMessage>
+  <UseVanillaLimits>false</UseVanillaLimits>
+  <KillNoOwnerBlocks>true</KillNoOwnerBlocks>
+  <ServerName>Server</ServerName>
+  <LogFileName />
+  <DenyMessage>Limit reached 
+{BC} blocks denied 
+BlockNames: 
+{BL}</DenyMessage>
+  <ProjectionDenyMessage>{BC} blocks removed from Projection. 
+BlockNames = 
+{BL}</ProjectionDenyMessage>
+  <GeneralException />
+  <EnableGridSpawnBlocking>true</EnableGridSpawnBlocking>
   <EnableConvertBlock>true</EnableConvertBlock>
   <BlockOwnershipTransfer>true</BlockOwnershipTransfer>
-  <MergerBlocking>false</MergerBlocking>
-  <UseVanillaLimits>false</UseVanillaLimits>
-  <GeneralException>
-    <string>Splice24</string>
-  </GeneralException>
-  <CountProjections>false</CountProjections>
-  <KillNoOwnerBlocks>false</KillNoOwnerBlocks>
-  <LogFileName>BlockLimiter-${shortdate}.log</LogFileName>
+  <MergerBlocking>true</MergerBlocking>
   <Annoy>true</Annoy>
-  <PunishInterval>300000</PunishInterval>
-  <AnnoyMessage>You're over set limit.  Use "!blocklimit mylimit" to access your limits</AnnoyMessage>
-  <AnnoyInterval>300</AnnoyInterval>
-  <AnnoyDuration>30000</AnnoyDuration>
+  <PunishInterval>15</PunishInterval>
+  <AnnoyMessage>You're in violation of set limits.  Use [!blocklimit mylimit] to view which limits you've exceeded</AnnoyMessage>
+  <AnnoyInterval>10</AnnoyInterval>
+  <AnnoyDuration>5000</AnnoyDuration>
 </BlockLimiterConfig>
 ```
