@@ -111,7 +111,23 @@
 |:----|:----|
 |XML:|`<Exceptions>value</Exceptions>` |
 |Description:| Replace `value` with strings of excepted player's steamid, name and/or faction's tag.  ie <string>YoMomma</string>`.  This must be within the LimitItem section as it's an exception to targeted limit compared to the general exception |  
+  
+### Filters
+|Setting:|FilterType|
+|:----|:----|
+|XML:|`<LimitFilterType>value</LimitFilterType>`|
+|Description:| Replace `value` with one of the following filters; `None`, `PlayerPlayTime`, `GridBlockCount`, `FactionMemberCount`, `GridMass`. | 
 
+|Setting:|FilterOperator|
+|:----|:----|
+|XML:|`<Compare>value</Comprare>`|
+|Description:| Replace `value` with an operator as such; `GreaterThan`, `LessThan`, or `Equal`. |  
+
+|Setting:|FilterValue|
+|:----|:----|
+|XML:|`<FilterValue>value</FilterValue>`|
+|Description:| Replace `value` with a numerical value for the filter. |  
+  
 
 # Punishment Settings  
 |Setting:|Annoy|
